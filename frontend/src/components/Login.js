@@ -21,16 +21,18 @@ const Login = () => {
       <div className='welcome-heading'>Welcome To Chatify</div>
       <div className='form-container'>
         <form onSubmit={handleLogin} className='login-form'>
-          <input
-            type='text'
-            placeholder='Enter your username'
-            value={username}
-            onChange={(e) => setUsername(e.target.value)}
-            required
-          />
-          <Link to={username.trim() !== '' ? `/chat/${username}` : '/'} >
-            <button className='login-link'>LOGIN</button>
-          </Link>
+          <div className='input-button-wrapper'>
+            <input
+              type='text'
+              placeholder='Enter your username'
+              value={username}
+              onChange={(e) => setUsername(e.target.value)}
+              required
+            />
+            <Link to={username.trim() !== '' ? `/chat/${username}` : '/'} >
+              <button className='login-link'>LOGIN</button>
+            </Link>
+          </div>
         </form>
       </div>
     </main>

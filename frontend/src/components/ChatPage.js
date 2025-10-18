@@ -58,15 +58,17 @@ const ChatPage = () => {
       <div className='chatbox-container'>
         <div className='chatbox'>
           <form onSubmit={handleSubmit}>
-            <input 
-              type='text'
-              placeholder='Enter a new message'
-              value={message}
-              onChange={(e) => setMessage(e.target.value)}
-            />
-            <button type='submit'>
-              <FaPaperPlane />
-            </button>
+            <div className='input-button-container'>
+              <input
+                type='text'
+                placeholder='Enter a new message'
+                value={message}
+                onChange={(e) => setMessage(e.target.value)}
+              />
+              <button type='submit'>
+                <FaPaperPlane />
+              </button>
+            </div>
           </form>
         </div>
       </div>
